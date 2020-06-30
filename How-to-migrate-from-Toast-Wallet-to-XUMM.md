@@ -28,7 +28,7 @@
 
 ---
 
-
+XUMM developers don't allow screenshots on Android for reasons of security. Bypassing this via Google Assistant 'What's on my screen?' feature also does not work (Pixel 3a XL running Android 10).
 
 - Open [XUMM](https://xumm.app/)
 - Select "Switch account" in the home screen (upper right corner). If the first account then proceed to next step
