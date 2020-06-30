@@ -1,12 +1,16 @@
-### How to migrate from Toast Wallet to XUMM
+### How to migrate from Toast Wallet to [XUMM](https://xumm.app/)
+
 
 This works without transfering funds or paying a new XRP account reserve. You even keep your r.. address.
+
+
 
 For EVERY account in Toast, open the account details screen and select 'Show Secret'.
 
 
 ![Toast Account Details Screen](https://user-images.githubusercontent.com/5115007/86066923-7b26c380-ba41-11ea-94c8-b8c4e296877c.png)
 
+---
 
 
 Enter the passphrase and select 'Reveal Secret'.
@@ -14,6 +18,7 @@ Enter the passphrase and select 'Reveal Secret'.
 
 ![Toast Show Secret Dialog](https://user-images.githubusercontent.com/5115007/86066925-7bbf5a00-ba41-11ea-8e19-e005be004ec3.png)
 
+---
 
 
 Copy/type the Account Secret string (starting with 's')
@@ -21,8 +26,9 @@ Copy/type the Account Secret string (starting with 's')
 
 ![Masked Account Secret](https://user-images.githubusercontent.com/5115007/86066924-7b26c380-ba41-11ea-9091-eb4cdf58a464.jpg)
 
+---
 
-Screenshots are disabled in the XUMM Android app by the developers. Bypassing this via Google Assistant 'What's on my screen?' did not work either.
+[XUMM](https://xumm.app/)
 
 - Open XUMM
 - Select "Switch account" in the home screen (upper right corner). If the first account then proceed to next step
