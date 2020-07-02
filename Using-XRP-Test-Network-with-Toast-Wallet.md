@@ -35,7 +35,17 @@ Balance 1,000 XRP
 
 The default server is shown on the last line underneath the menu (begins with 'wss')
 
-2. Select 'Add Gateway'
+2. Select 'Add Gateway' to bring up the screen shown below
+
+3. Confirm the action
+
+#### Reset Gateway
+
+Toast Wallet will reset the gateway to the default (Ripple Public Mainnet Server) by selecting 'Reset Gateway' from the Settings screen and confirming the action and restarting the app or refreshing the page of the browser version
+
+>This will clear the custom gateways that Toast Wallet connects to. The default gateways will be restored next time the app starts. Would you like to clear custom gateways? This will not harm you wallet.
+
+![Add-Gateway Menu](https://user-images.githubusercontent.com/5115007/86407865-d942e900-bc83-11ea-9696-b12b5170d303.png)
 
 3. Paste in Testnet Gateway Address
 
@@ -44,9 +54,9 @@ The default server is shown on the last line underneath the menu (begins with 'w
 
 1. Select the '+' button in the Accounts Screen in Toast
 
-![Add-Existing-Account-Menu](https://user-images.githubusercontent.com/5115007/86402994-d1cb1200-bc7a-11ea-8f2d-23d21a244dae.png)
-
 2. Select 'Add Existing Account' to bring up the screen shown below
+
+![Add-Existing-Account-Menu](https://user-images.githubusercontent.com/5115007/86402994-d1cb1200-bc7a-11ea-8f2d-23d21a244dae.png)
 
 3. Paste in the secret provided from generating Testnet credentials
 
