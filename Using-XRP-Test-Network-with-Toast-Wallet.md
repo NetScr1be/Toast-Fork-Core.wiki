@@ -1,5 +1,5 @@
 
-## XRP Faucets
+### XRP Faucets
 
 Source: [XRP Ledger Dev Tools: XRP Faucets](https://xrpl.org/xrp-testnet-faucet.html)
 
@@ -16,8 +16,8 @@ Clicking the Generate Testnet Credentials button on the XRP Faucets page returns
 
 ```Your Testnet Credentials
 
-Address <Address (begins with 'r')
-Secret  <Address (begins with 's')
+Address <Address (begins with 'r')>
+Secret  <Address (begins with 's')>
 Balance 1,000 XRP
 ```
 
@@ -36,23 +36,27 @@ Balance 1,000 XRP
 The default server is shown on the last line underneath the menu (begins with 'wss')
 
 2. Select 'Add Gateway'
+
 3. Paste in Testnet Gateway Address
-4. Select the '+' button in the Accounts Screen in Toast
-5. Select 'Add Existing Account' to bring up the screen shown below
+
 
 ## Importing Testnet Account(s) to Toast Wallet
 
+1. Select the '+' button in the Accounts Screen in Toast
+
 ![Add-Existing-Account-Menu](https://user-images.githubusercontent.com/5115007/86402994-d1cb1200-bc7a-11ea-8f2d-23d21a244dae.png)
 
-1. Paste in the secret provided from generating Testnet credentials
+2. Select 'Add Existing Account' to bring up the screen shown below
 
-2. Paste in the Address provided from generating Testnet credentials
+3. Paste in the secret provided from generating Testnet credentials
 
-3. Input the wallet passphrase
+4. Paste in the Address provided from generating Testnet credentials
 
-4. Click 'Import Account'
+5. Input the wallet passphrase
 
-5. Repeat with a second set of Testnet credentials to have two accounts in one wallet
+6. Click 'Import Account'
+
+7. Repeat with a second set of Testnet credentials to have two accounts in one wallet
 
 
 
